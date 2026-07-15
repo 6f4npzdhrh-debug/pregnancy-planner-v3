@@ -1,0 +1,702 @@
+{
+  "meta": {
+    "title": "我們的孕期與寶寶準備計畫",
+    "subtitle": "從孕期檢查、托嬰安排到寶寶用品，一次集中管理",
+    "dueDate": "2027-01-28",
+    "startDate": "2026-07-15",
+    "motherName": "太太",
+    "hospital": "台安醫院",
+    "postpartumCenter": "松山挺媽咪",
+    "daycareTarget": "產後約 2 個月送托",
+    "version": "V3",
+    "theme": "Baby Journey",
+    "totalBudget": 100000
+  },
+  "milestones": [
+    {
+      "id": "nt",
+      "date": "2026-07-19",
+      "title": "頸部透明帶 NT",
+      "category": "孕期醫療",
+      "status": "booked",
+      "priority": "high",
+      "location": "台安醫院",
+      "notes": "已預約。檢查當天攜帶媽媽手冊、健保卡與相關檢查資料。"
+    },
+    {
+      "id": "daycare-call",
+      "date": "2026-07-20",
+      "title": "開始聯絡準公共托嬰中心",
+      "category": "托嬰與行政",
+      "status": "todo",
+      "priority": "high",
+      "location": "",
+      "notes": "先電話詢問名額、候補方式、可否安排參觀，以及預計 2027 年 3 月左右入托。"
+    },
+    {
+      "id": "amnio-book",
+      "date": "2026-07-24",
+      "title": "預約羊膜穿刺與羊膜晶片",
+      "category": "孕期醫療",
+      "status": "todo",
+      "priority": "high",
+      "location": "",
+      "notes": "不做 NIPT，直接安排羊膜穿刺與羊膜晶片。實際日期依醫師評估與院所可預約時段。"
+    },
+    {
+      "id": "amnio",
+      "date": "2026-08-13",
+      "dateLabel": "約 16 週",
+      "title": "羊膜穿刺＋羊膜晶片",
+      "category": "孕期醫療",
+      "status": "pending",
+      "priority": "high",
+      "location": "",
+      "notes": "暫以 16 週估算，實際日期待預約。完成後追蹤檢查報告。"
+    },
+    {
+      "id": "level2-book",
+      "date": "2026-08-20",
+      "title": "預約高層次超音波",
+      "category": "孕期醫療",
+      "status": "todo",
+      "priority": "high",
+      "location": "",
+      "notes": "熱門院所與醫師可能額滿，建議第二孕期初期就先完成預約。"
+    },
+    {
+      "id": "level2",
+      "date": "2026-09-17",
+      "dateLabel": "約 21 週",
+      "title": "高層次超音波",
+      "category": "孕期醫療",
+      "status": "pending",
+      "priority": "high",
+      "location": "",
+      "notes": "暫以 20～22 週中間值估算，實際日期待預約。"
+    },
+    {
+      "id": "anniversary-research",
+      "date": "2026-09-01",
+      "title": "完成大型用品品牌比較",
+      "category": "寶寶用品",
+      "status": "todo",
+      "priority": "medium",
+      "location": "",
+      "notes": "安全汽座、推車、嬰兒床先完成候選清單、尺寸確認與預算上限。"
+    },
+    {
+      "id": "anniversary-buy",
+      "date": "2026-10-01",
+      "dateLabel": "周年慶期間",
+      "title": "周年慶購買大型用品",
+      "category": "寶寶用品",
+      "status": "pending",
+      "priority": "high",
+      "location": "新光三越",
+      "notes": "優先購買安全汽座、推車、嬰兒床與床墊。日期依實際周年慶檔期調整。"
+    },
+    {
+      "id": "gdm",
+      "date": "2026-10-15",
+      "dateLabel": "約 24～28 週",
+      "title": "妊娠糖尿病篩檢",
+      "category": "孕期醫療",
+      "status": "pending",
+      "priority": "high",
+      "location": "",
+      "notes": "依產檢醫師安排進行。"
+    },
+    {
+      "id": "vaccines",
+      "date": "2026-11-05",
+      "dateLabel": "第三孕期",
+      "title": "確認孕期疫苗",
+      "category": "孕期醫療",
+      "status": "pending",
+      "priority": "medium",
+      "location": "",
+      "notes": "與產檢醫師確認百日咳、流感等疫苗時程與適用性。"
+    },
+    {
+      "id": "small-items",
+      "date": "2026-11-15",
+      "title": "完成新生兒小型用品採買",
+      "category": "寶寶用品",
+      "status": "pending",
+      "priority": "medium",
+      "location": "",
+      "notes": "奶瓶、消毒設備、澡盆、衣物、包巾、體溫計與基本護理用品。"
+    },
+    {
+      "id": "leave-admin",
+      "date": "2026-11-20",
+      "title": "確認產假、陪產假與育嬰留停",
+      "category": "托嬰與行政",
+      "status": "pending",
+      "priority": "medium",
+      "location": "",
+      "notes": "確認雙方公司申請流程、所需文件與預計復職日期。"
+    },
+    {
+      "id": "gbss",
+      "date": "2026-12-31",
+      "dateLabel": "約 35～37 週",
+      "title": "B 型鏈球菌篩檢",
+      "category": "孕期醫療",
+      "status": "pending",
+      "priority": "high",
+      "location": "",
+      "notes": "依醫師安排。"
+    },
+    {
+      "id": "hospital-bag",
+      "date": "2026-12-15",
+      "title": "完成待產包與返家準備",
+      "category": "待產與月中",
+      "status": "pending",
+      "priority": "high",
+      "location": "",
+      "notes": "包含證件、住院用品、月中用品、寶寶返家衣物與汽座安裝。"
+    },
+    {
+      "id": "birth",
+      "date": "2027-01-28",
+      "title": "預產期",
+      "category": "出生後安排",
+      "status": "pending",
+      "priority": "high",
+      "location": "",
+      "notes": "實際生產日期可能提前或延後。"
+    },
+    {
+      "id": "postpartum-center",
+      "date": "2027-02-01",
+      "dateLabel": "產後",
+      "title": "入住月子中心",
+      "category": "待產與月中",
+      "status": "booked",
+      "priority": "high",
+      "location": "松山挺媽咪",
+      "notes": "入住日期依實際生產日調整。"
+    },
+    {
+      "id": "daycare-start",
+      "date": "2027-03-28",
+      "dateLabel": "產後約 2 個月",
+      "title": "寶寶開始托嬰",
+      "category": "托嬰與行政",
+      "status": "pending",
+      "priority": "high",
+      "location": "",
+      "notes": "需提前確認名額、入托文件、健康檢查與適應期安排。"
+    }
+  ],
+  "categories": [
+    {
+      "id": "medical",
+      "title": "孕期醫療",
+      "icon": "medical",
+      "description": "產檢、檢查、報告與孕期疫苗",
+      "items": [
+        {
+          "id": "m1",
+          "text": "7/19 完成 NT 頸部透明帶檢查",
+          "status": "booked"
+        },
+        {
+          "id": "m2",
+          "text": "預約羊膜穿刺與羊膜晶片",
+          "status": "todo"
+        },
+        {
+          "id": "m3",
+          "text": "追蹤羊膜穿刺與羊膜晶片報告",
+          "status": "todo"
+        },
+        {
+          "id": "m4",
+          "text": "預約並完成高層次超音波",
+          "status": "todo"
+        },
+        {
+          "id": "m5",
+          "text": "完成妊娠糖尿病篩檢",
+          "status": "todo"
+        },
+        {
+          "id": "m6",
+          "text": "與醫師確認百日咳、流感等疫苗",
+          "status": "todo"
+        },
+        {
+          "id": "m7",
+          "text": "完成 B 型鏈球菌篩檢",
+          "status": "todo"
+        },
+        {
+          "id": "m8",
+          "text": "第三孕期依醫師安排增加產檢頻率",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "daycare",
+      "title": "托嬰與行政",
+      "icon": "building",
+      "description": "托嬰中心、公司流程與出生後行政",
+      "items": [
+        {
+          "id": "d1",
+          "text": "下週開始打電話詢問準公共托嬰中心",
+          "status": "todo"
+        },
+        {
+          "id": "d2",
+          "text": "安排托嬰中心參觀",
+          "status": "todo"
+        },
+        {
+          "id": "d3",
+          "text": "至少排入多間候補名單",
+          "status": "todo"
+        },
+        {
+          "id": "d4",
+          "text": "確認 2027 年 3 月左右入托名額",
+          "status": "todo"
+        },
+        {
+          "id": "d5",
+          "text": "確認產假、陪產假與育嬰留停流程",
+          "status": "todo"
+        },
+        {
+          "id": "d6",
+          "text": "整理出生登記、健保與補助所需文件",
+          "status": "todo"
+        },
+        {
+          "id": "d7",
+          "text": "確認托嬰入托文件與健康檢查",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "寶寶用品",
+      "icon": "cart",
+      "description": "大型用品、餵奶、睡眠、清潔與照護",
+      "items": [
+        {
+          "id": "s1",
+          "text": "安全汽座：確認車型相容、安裝方式與使用年限",
+          "status": "todo"
+        },
+        {
+          "id": "s2",
+          "text": "推車：試推、確認收折尺寸與電梯／後車廂空間",
+          "status": "todo"
+        },
+        {
+          "id": "s3",
+          "text": "嬰兒床：確認房間尺寸、床墊與安全規格",
+          "status": "todo"
+        },
+        {
+          "id": "s4",
+          "text": "床墊、防水保潔墊與床包",
+          "status": "todo"
+        },
+        {
+          "id": "s5",
+          "text": "奶瓶、奶嘴、奶瓶刷與消毒設備",
+          "status": "todo"
+        },
+        {
+          "id": "s6",
+          "text": "澡盆、紗布巾、浴巾與清潔用品",
+          "status": "todo"
+        },
+        {
+          "id": "s7",
+          "text": "包屁衣、紗布衣、包巾與外出衣物",
+          "status": "todo"
+        },
+        {
+          "id": "s8",
+          "text": "NB 尿布、濕紙巾與屁屁膏少量備貨",
+          "status": "todo"
+        },
+        {
+          "id": "s9",
+          "text": "體溫計、吸鼻器與嬰兒指甲剪",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "postpartum",
+      "title": "待產與月中",
+      "icon": "bag",
+      "description": "住院、月子中心與返家準備",
+      "items": [
+        {
+          "id": "p1",
+          "text": "確認松山挺媽咪入住規則與提供用品",
+          "status": "todo"
+        },
+        {
+          "id": "p2",
+          "text": "準備媽媽待產包",
+          "status": "todo"
+        },
+        {
+          "id": "p3",
+          "text": "準備爸爸陪產與住院用品",
+          "status": "todo"
+        },
+        {
+          "id": "p4",
+          "text": "確認證件、健保卡、媽媽手冊與必要文件",
+          "status": "todo"
+        },
+        {
+          "id": "p5",
+          "text": "返家前完成汽座安裝",
+          "status": "todo"
+        },
+        {
+          "id": "p6",
+          "text": "返家前完成嬰兒床組裝與寢具清洗",
+          "status": "todo"
+        },
+        {
+          "id": "p7",
+          "text": "返家前完成奶瓶與餵奶設備清潔消毒",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "afterbirth",
+      "title": "出生後安排",
+      "icon": "baby",
+      "description": "報戶口、健保、篩檢、疫苗與托嬰銜接",
+      "items": [
+        {
+          "id": "a1",
+          "text": "完成出生登記與報戶口",
+          "status": "todo"
+        },
+        {
+          "id": "a2",
+          "text": "辦理新生兒健保",
+          "status": "todo"
+        },
+        {
+          "id": "a3",
+          "text": "確認新生兒篩檢結果",
+          "status": "todo"
+        },
+        {
+          "id": "a4",
+          "text": "依兒科時程安排預防接種",
+          "status": "todo"
+        },
+        {
+          "id": "a5",
+          "text": "申請符合資格的生育與育兒補助",
+          "status": "todo"
+        },
+        {
+          "id": "a6",
+          "text": "托嬰前安排作息與奶量紀錄",
+          "status": "todo"
+        },
+        {
+          "id": "a7",
+          "text": "預留 1～2 週托嬰適應期",
+          "status": "todo"
+        }
+      ]
+    }
+  ],
+  "shopping": [
+    {
+      "id": "car-seat",
+      "name": "安全汽座",
+      "priority": "必買",
+      "plannedTime": "新光三越周年慶",
+      "budget": "",
+      "status": "research",
+      "checkpoints": [
+        "符合車型與固定方式",
+        "新生兒可用",
+        "實際安裝與拆卸便利",
+        "確認製造日期與使用期限"
+      ],
+      "candidates": [
+        "Nuna",
+        "Joie",
+        "Cybex",
+        "Britax"
+      ]
+    },
+    {
+      "id": "stroller",
+      "name": "推車",
+      "priority": "必買",
+      "plannedTime": "新光三越周年慶",
+      "budget": "",
+      "status": "research",
+      "checkpoints": [
+        "實際試推",
+        "單手收折",
+        "後車廂尺寸",
+        "重量與避震",
+        "可否搭配汽座"
+      ],
+      "candidates": [
+        "Nuna",
+        "Cybex",
+        "Bugaboo",
+        "Joolz"
+      ]
+    },
+    {
+      "id": "crib",
+      "name": "嬰兒床",
+      "priority": "必買",
+      "plannedTime": "新光三越周年慶",
+      "budget": "",
+      "status": "research",
+      "checkpoints": [
+        "房間尺寸",
+        "床墊密合",
+        "欄杆間距",
+        "穩固性",
+        "避免多餘軟墊與厚重寢具"
+      ],
+      "candidates": [
+        "Stokke",
+        "Chicco",
+        "Aprica",
+        "IKEA"
+      ]
+    },
+    {
+      "id": "sterilizer",
+      "name": "消毒／烘乾設備",
+      "priority": "建議",
+      "plannedTime": "孕期 24～30 週",
+      "budget": "",
+      "status": "later",
+      "checkpoints": [
+        "先確認月中是否提供",
+        "容量",
+        "清潔難度",
+        "烘乾功能"
+      ],
+      "candidates": [
+        "Combi",
+        "hegen",
+        "小獅王辛巴",
+        "nac nac"
+      ]
+    },
+    {
+      "id": "feeding",
+      "name": "奶瓶與餵奶用品",
+      "priority": "必備",
+      "plannedTime": "孕期 28～32 週",
+      "budget": "",
+      "status": "later",
+      "checkpoints": [
+        "先少量購買",
+        "避免一次囤太多同品牌",
+        "準備奶瓶刷與收納空間"
+      ],
+      "candidates": [
+        "Pigeon",
+        "hegen",
+        "Combi",
+        "Philips Avent"
+      ]
+    },
+    {
+      "id": "bath",
+      "name": "澡盆與清潔用品",
+      "priority": "必備",
+      "plannedTime": "孕期 28～32 週",
+      "budget": "",
+      "status": "later",
+      "checkpoints": [
+        "防滑與排水",
+        "浴巾與紗布巾",
+        "少量溫和清潔用品"
+      ],
+      "candidates": [
+        "Stokke",
+        "Richell",
+        "Karibu",
+        "Aprica"
+      ]
+    },
+    {
+      "id": "diapers",
+      "name": "尿布與耗材",
+      "priority": "必備",
+      "plannedTime": "預產期前 1～2 個月",
+      "budget": "",
+      "status": "later",
+      "checkpoints": [
+        "NB 尺寸少量備貨",
+        "確認月中提供品牌與數量",
+        "不要大量囤貨"
+      ],
+      "candidates": [
+        "Pampers",
+        "Merries",
+        "Moony",
+        "滿意寶寶"
+      ]
+    }
+  ],
+  "daycare": {
+    "targetStart": "2027-03",
+    "questions": [
+      "目前是否可登記 2027 年 3 月左右的名額？",
+      "候補制度與通知方式是什麼？",
+      "是否可先安排參觀？",
+      "準公共補助後的實際月費與額外費用？",
+      "師生比、照護空間與監視器政策？",
+      "請假、停托、延托與臨時接送規則？",
+      "入托前需要哪些健康檢查與文件？",
+      "是否有新生兒或 2～3 個月寶寶的照護經驗？"
+    ]
+  },
+  "weeklyGrowth": [
+    {
+      "week": 12,
+      "size": "萊姆",
+      "emoji": "🍋",
+      "length": "約 5–6 cm",
+      "note": "五官與四肢持續發育，進入第一孕期尾聲。"
+    },
+    {
+      "week": 13,
+      "size": "檸檬",
+      "emoji": "🍋",
+      "length": "約 7 cm",
+      "note": "寶寶活動增加，器官持續成熟。"
+    },
+    {
+      "week": 14,
+      "size": "桃子",
+      "emoji": "🍑",
+      "length": "約 8–9 cm",
+      "note": "進入第二孕期，身體比例逐漸改變。"
+    },
+    {
+      "week": 15,
+      "size": "蘋果",
+      "emoji": "🍎",
+      "length": "約 10 cm",
+      "note": "骨骼與肌肉持續發展。"
+    },
+    {
+      "week": 16,
+      "size": "酪梨",
+      "emoji": "🥑",
+      "length": "約 12 cm",
+      "note": "常見羊膜穿刺安排週數，依醫師評估為準。"
+    },
+    {
+      "week": 17,
+      "size": "石榴",
+      "emoji": "🔴",
+      "length": "約 13 cm",
+      "note": "神經系統與感官持續發育。"
+    },
+    {
+      "week": 18,
+      "size": "甜椒",
+      "emoji": "🫑",
+      "length": "約 14 cm",
+      "note": "部分孕婦可能開始感覺胎動。"
+    },
+    {
+      "week": 19,
+      "size": "芒果",
+      "emoji": "🥭",
+      "length": "約 15 cm",
+      "note": "皮膚與感官持續成熟。"
+    },
+    {
+      "week": 20,
+      "size": "香蕉",
+      "emoji": "🍌",
+      "length": "約 16 cm",
+      "note": "通常進入高層次超音波的重要期間。"
+    },
+    {
+      "week": 21,
+      "size": "紅蘿蔔",
+      "emoji": "🥕",
+      "length": "約 27 cm",
+      "note": "胎動可能逐漸明顯。"
+    },
+    {
+      "week": 22,
+      "size": "木瓜",
+      "emoji": "🧡",
+      "length": "約 28 cm",
+      "note": "感官與呼吸系統持續發育。"
+    },
+    {
+      "week": 24,
+      "size": "玉米",
+      "emoji": "🌽",
+      "length": "約 30 cm",
+      "note": "進入妊娠糖尿病篩檢常見週期。"
+    },
+    {
+      "week": 28,
+      "size": "茄子",
+      "emoji": "🍆",
+      "length": "約 37 cm",
+      "note": "進入第三孕期，產檢頻率可能逐步增加。"
+    },
+    {
+      "week": 32,
+      "size": "南瓜",
+      "emoji": "🎃",
+      "length": "約 42 cm",
+      "note": "持續準備待產與寶寶返家用品。"
+    },
+    {
+      "week": 36,
+      "size": "哈密瓜",
+      "emoji": "🍈",
+      "length": "約 47 cm",
+      "note": "接近足月，依醫師安排完成相關篩檢。"
+    },
+    {
+      "week": 40,
+      "size": "西瓜",
+      "emoji": "🍉",
+      "length": "約 50 cm",
+      "note": "預產期附近，實際出生日期可能提前或延後。"
+    }
+  ],
+  "dadTips": [
+    "確認下一次產檢時間與交通安排",
+    "協助整理托嬰中心電話名單",
+    "陪同散步或安排低強度活動",
+    "記錄大型用品候選品牌與價格",
+    "確認太太近期是否有不舒服或需要補充用品"
+  ]
+}

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#eef3f7">
+  <title>Baby Journey V3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <div class="app">
+    <aside class="sidebar glass">
+      <div class="brand">
+        <div class="brand-mark">B</div>
+        <div>
+          <strong>Baby Journey</strong>
+          <span>Family dashboard</span>
+        </div>
+      </div>
+      <nav id="desktop-nav"></nav>
+      <div class="side-note">
+        <span>預產期</span>
+        <strong id="side-due">—</strong>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">OUR FAMILY JOURNEY</p>
+          <h1>我們的孕期與寶寶準備計畫</h1>
+        </div>
+        <button id="reset-btn" class="icon-button" aria-label="重設資料">↻</button>
+      </header>
+
+      <section id="overview" class="page active">
+        <div class="hero-grid">
+          <article class="hero-card hero-main">
+            <div class="hero-copy">
+              <span class="soft-label">目前孕期</span>
+              <h2 id="pregnancy-week">—</h2>
+              <p id="pregnancy-stage">—</p>
+              <div class="progress-line"><span id="pregnancy-progress"></span></div>
+              <div class="hero-meta">
+                <span id="progress-text">—</span>
+                <span id="days-left">—</span>
+              </div>
+            </div>
+            <div class="orb-wrap">
+              <div class="orb">
+                <span id="baby-emoji">🍋</span>
+              </div>
+              <strong id="baby-size">—</strong>
+              <small id="baby-length">—</small>
+            </div>
+          </article>
+
+          <article class="glass metric-card">
+            <span>下一個重要事項</span>
+            <strong id="next-countdown">—</strong>
+            <h3 id="next-title">—</h3>
+            <p id="next-date">—</p>
+          </article>
+
+          <article class="glass metric-card ring-card">
+            <div class="ring" id="completion-ring">
+              <div><strong id="completion-rate">0%</strong><span>完成度</span></div>
+            </div>
+            <p id="completion-count">0 / 0 項</p>
+          </article>
+        </div>
+
+        <div class="section-head">
+          <div>
+            <span class="soft-label">TODAY</span>
+            <h2>現在最重要的事</h2>
+          </div>
+          <span id="today-date"></span>
+        </div>
+        <div id="focus-cards" class="focus-grid"></div>
+
+        <div class="section-head">
+          <div>
+            <span class="soft-label">THIS MONTH</span>
+            <h2>準備進度</h2>
+          </div>
+        </div>
+        <div id="progress-board" class="progress-board glass"></div>
+
+        <div class="section-head">
+          <div>
+            <span class="soft-label">DAD MODE</span>
+            <h2>今天可以幫忙什麼</h2>
+          </div>
+        </div>
+        <div id="dad-tips" class="tips-grid"></div>
+      </section>
+
+      <section id="timeline" class="page">
+        <div class="page-heading">
+          <span class="soft-label">PREGNANCY TIMELINE</span>
+          <h2>從現在到寶寶出生</h2>
+          <p>依預產期推估，尚未預約的日期請以醫師與院所實際安排為準。</p>
+        </div>
+        <div id="timeline-track" class="journey-track"></div>
+      </section>
+
+      <section id="checklist" class="page">
+        <div class="page-heading">
+          <span class="soft-label">CHECKLIST</span>
+          <h2>五大類待辦</h2>
+          <p>卡片可展開，勾選狀態儲存在目前瀏覽器。</p>
+        </div>
+        <div id="category-grid" class="category-grid"></div>
+      </section>
+
+      <section id="shopping" class="page">
+        <div class="page-heading">
+          <span class="soft-label">SHOPPING STUDIO</span>
+          <h2>寶寶用品與預算</h2>
+          <p>先研究、周年慶再下單，避免孕晚期集中採買。</p>
+        </div>
+        <div class="budget-hero glass">
+          <div>
+            <span>整體預算</span>
+            <strong id="budget-total">NT$ 100,000</strong>
+          </div>
+          <div>
+            <span>目前輸入</span>
+            <strong id="budget-used">NT$ 0</strong>
+          </div>
+          <div class="budget-bar"><span id="budget-progress"></span></div>
+        </div>
+        <div id="shopping-grid" class="shopping-grid"></div>
+      </section>
+
+      <section id="daycare" class="page">
+        <div class="page-heading">
+          <span class="soft-label">DAYCARE</span>
+          <h2>準公共托嬰追蹤</h2>
+          <p>預計產後約兩個月送托，建議現在就開始聯絡與排候補。</p>
+        </div>
+        <div class="daycare-layout">
+          <article class="glass daycare-card">
+            <span class="soft-label">TARGET</span>
+            <strong>2027 年 3 月左右</strong>
+            <p>預計開始送托</p>
+          </article>
+          <article class="glass daycare-card">
+            <span class="soft-label">ACTION</span>
+            <strong>下週開始</strong>
+            <p>電話詢問與預約參觀</p>
+          </article>
+        </div>
+        <div class="section-head">
+          <div><span class="soft-label">CALL SCRIPT</span><h2>電話詢問清單</h2></div>
+        </div>
+        <div id="daycare-questions" class="question-list"></div>
+      </section>
+    </main>
+
+    <nav id="mobile-nav" class="mobile-nav glass"></nav>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
